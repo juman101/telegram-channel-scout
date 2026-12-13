@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block title %}Shortlists · Channel Scout{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Shortlists</h1><div class="muted">Each run turns a campaign brief into a ranked list of Telegram channels.</div></div>
+<a class="btn btn-primary" href="{{ ctx.base_url }}/new">New brief</a></div>
+{% if not runs %}<div class="card empty">No shortlists yet. <a href="{{ ctx.base_url }}/new">Write your first brief</a>.</div>
+{% else %}
+<table class="table"><thead><tr><th>#</th><th>Product</th><th>Channels</th><th>Status</th><th>Created</th><th></th></tr></thead><tbody>
+{% for r in runs %}<tr><td>{{ r.id }}</td><td><a href="{{ ctx.base_url }}/runs/{{ r.id }}">{{ r.product }}</a></td>
+<td>{{ r.shortlisted }}</td><td><span class="badge {{ 'badge-ok' if r.status == 'done' else 'badge-bad' }}">{{ r.status }}</span></td>
+<td class="muted">{{ r.created_at.strftime('%Y-%m-%d %H:%M') }}</td>
+<td>{% if r.result %}<a class="btn btn-sm" href="{{ ctx.base_url }}/runs/{{ r.id }}/csv">CSV</a>{% endif %}</td></tr>{% endfor %}
+</tbody></table>{% endif %}
+{% endblock %}

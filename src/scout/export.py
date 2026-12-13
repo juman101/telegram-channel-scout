@@ -48,6 +48,12 @@ def to_sheets(sl: Shortlist, spreadsheet_id: str, worksheet: str = "Scout shortl
 
 def to_html(sl: Shortlist) -> str:
     """A self-contained HTML report of the shortlist, for people rather than machines."""
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Scout shortlist</title></head>
+<body style="margin:0;background:#f6f7f9">{report_fragment(sl)}</body></html>"""
+
+
+def report_fragment(sl: Shortlist) -> str:
+    """The report as an embeddable block with its styles scoped to .scout-report (used by the Tooldesk plugin)."""
     from html import escape
 
     b = sl.brief
@@ -73,21 +79,25 @@ def to_html(sl: Shortlist) -> str:
   <td class="num">{'&#10003;' if c.in_budget_plan else ''}</td>
   <td class="why">{escape(c.explanation)}</td>
 </tr>""")
-    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Scout shortlist</title>
-<style>
-body{{font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;color:#1d2433;background:#f6f7f9;margin:0;padding:24px}}
-h1{{margin:0 0 4px;font-size:22px}} .muted{{color:#5b6475;font-size:12px}}
-.cards{{display:flex;gap:12px;margin:16px 0;flex-wrap:wrap}} .card{{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:10px 14px;min-width:150px}}
-.card b{{display:block;font-size:20px}}
-table{{border-collapse:collapse;width:100%;background:#fff;border:1px solid #dde1e8}}
-th,td{{padding:8px;border-bottom:1px solid #e8ebf0;vertical-align:top;text-align:left}}
-th{{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#5b6475;background:#fafbfc}}
-.num{{text-align:right;white-space:nowrap}} .why{{font-size:12px;color:#39404f;max-width:460px}}
-.bar{{display:inline-block;width:70px;height:7px;background:#eef0f4;border-radius:4px;margin-right:4px;vertical-align:middle}}
-.bar span{{display:block;height:7px;border-radius:4px}}
-.pill{{padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600}} .ok{{background:#e3f4ea;color:#1f7a4d}}
-.warn{{background:#fff3d6;color:#9a6400}} .bad{{background:#fde7e5;color:#b3261e}}
-</style></head><body>
+    return f"""<div class="scout-report"><style>
+.scout-report{{font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;color:#1d2433;background:#f6f7f9;margin:0;padding:24px}}
+.scout-report h1{{margin:0 0 4px;font-size:22px}}
+.scout-report .muted{{color:#5b6475;font-size:12px}}
+.scout-report .cards{{display:flex;gap:12px;margin:16px 0;flex-wrap:wrap}}
+.scout-report .card{{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:10px 14px;min-width:150px}}
+.scout-report .card b{{display:block;font-size:20px}}
+.scout-report table{{border-collapse:collapse;width:100%;background:#fff;border:1px solid #dde1e8}}
+.scout-report th,.scout-report td{{padding:8px;border-bottom:1px solid #e8ebf0;vertical-align:top;text-align:left}}
+.scout-report th{{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#5b6475;background:#fafbfc}}
+.scout-report .num{{text-align:right;white-space:nowrap}}
+.scout-report .why{{font-size:12px;color:#39404f;max-width:460px}}
+.scout-report .bar{{display:inline-block;width:70px;height:7px;background:#eef0f4;border-radius:4px;margin-right:4px;vertical-align:middle}}
+.scout-report .bar span{{display:block;height:7px;border-radius:4px}}
+.scout-report .pill{{padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600}}
+.scout-report .ok{{background:#e3f4ea;color:#1f7a4d}}
+.scout-report .warn{{background:#fff3d6;color:#9a6400}}
+.scout-report .bad{{background:#fde7e5;color:#b3261e}}
+</style>
 <h1>Channel shortlist: {escape(b.product)}</h1>
 <div class="muted">Audience: {escape(b.audience)} &middot; language {escape(b.language)}{' &middot; geo ' + escape(b.geo) if b.geo else ''}
  &middot; max ${b.max_price_per_post:,.0f}/post &middot; target CPF ${b.target_cpf:.2f}</div>
@@ -106,7 +116,7 @@ th{{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#5b6475;b
 {''.join(f"<tr><td><b>@{escape(c.username)}</b><div class='muted'>{c.subscribers:,} subs</div></td><td class='num'>{c.fit.score:.0%}</td>"
          f"<td class='num'>{(c.quality.er or 0):.1%}</td><td class='why'>{'<br>'.join(escape(r) for r in c.fraud.reasons)}</td></tr>"
          for c in sl.flagged)}
-</table></body></html>"""
+</table></div>"""
 
 
 def b_weight(sl: Shortlist, key: str) -> float:

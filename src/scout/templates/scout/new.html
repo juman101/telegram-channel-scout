@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block title %}New brief · Channel Scout{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>New brief</h1><div class="muted">Data source: {{ ctx.settings.get('provider') or 'demo' }}{% if (ctx.settings.get('provider') or 'demo') == 'demo' %} (synthetic channels; set a TGStat token in app settings for real data){% endif %}</div></div></div>
+{% if error %}<div class="alert alert-warn">{{ error }}</div>{% endif %}
+<form method="post" action="{{ ctx.base_url }}/runs" class="card" style="max-width:760px">
+{{ csrf_input() if csrf_input is defined else "" }}
+<div class="form-row"><label>Product</label><input name="product" required value="{{ form.product or '' }}" placeholder="Expense tracking app for salaried professionals"></div>
+<div class="grid-2"><div class="form-row"><label>Topic</label><input name="topic" required value="{{ form.topic or '' }}" placeholder="personal finance"></div>
+<div class="form-row"><label>Keywords (comma separated)</label><input name="keywords" value="{{ form.keywords or '' }}" placeholder="budget, savings, investing"></div></div>
+<div class="form-row"><label>Audience</label><textarea name="audience" required placeholder="Salaried professionals aged 22-40 in India">{{ form.audience or '' }}</textarea></div>
+<div class="grid-3"><div class="form-row"><label>Language</label><input name="language" value="{{ form.language or 'en' }}"></div>
+<div class="form-row"><label>Country (optional)</label><input name="geo" value="{{ form.geo or '' }}" placeholder="IN"></div>
+<div class="form-row"><label>Shortlist size</label><input name="shortlist_size" type="number" min="1" max="500" value="{{ form.shortlist_size or 50 }}"></div></div>
+<div class="grid-3"><div class="form-row"><label>Total budget (USD)</label><input name="total_budget" type="number" step="0.01" required value="{{ form.total_budget or 1500 }}"></div>
+<div class="form-row"><label>Max price per post (USD)</label><input name="max_price_per_post" type="number" step="0.01" required value="{{ form.max_price_per_post or 250 }}"></div>
+<div class="form-row"><label>Target cost per follower (USD)</label><input name="target_cpf" type="number" step="0.01" required value="{{ form.target_cpf or 0.6 }}"></div></div>
+<button class="btn btn-primary">Build shortlist</button></form>
+{% endblock %}

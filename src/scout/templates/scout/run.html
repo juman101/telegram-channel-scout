@@ -1,0 +1,8 @@
+{% extends "layout.html" %}
+{% block title %}{{ run.product }} · Channel Scout{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>{{ run.product }}</h1><div class="muted">Run #{{ run.id }} · {{ run.created_at.strftime('%Y-%m-%d %H:%M') }}</div></div>
+{% if run.result %}<a class="btn" href="{{ ctx.base_url }}/runs/{{ run.id }}/csv">Download CSV</a>{% endif %}</div>
+{% if run.error %}<div class="alert alert-warn">{{ run.error }}</div>{% endif %}
+{% if report %}<div class="card" style="padding:0;overflow-x:auto">{{ report | safe }}</div>{% endif %}
+{% endblock %}
