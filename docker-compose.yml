@@ -1,0 +1,36 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [{path: .env, required: false}]
+    environment:
+      DATABASE_URL: postgresql+psycopg://scout:scout@db:5432/scout
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_started}
+
+  worker:
+    build: .
+    command: ["rq", "worker", "scout", "--url", "redis://redis:6379/0"]
+    env_file: [{path: .env, required: false}]
+    environment:
+      DATABASE_URL: postgresql+psycopg://scout:scout@db:5432/scout
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_started}
+
+  db:
+    image: postgres:17
+    environment: {POSTGRES_USER: scout, POSTGRES_PASSWORD: scout, POSTGRES_DB: scout}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scout"]
+      interval: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+
+volumes:
+  pgdata:

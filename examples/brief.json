@@ -1,0 +1,12 @@
+{
+  "product": "Expense tracking and budgeting app for salaried professionals",
+  "topic": "personal finance",
+  "audience": "Salaried professionals aged 22-40 in India who want to save and invest more",
+  "language": "en",
+  "geo": "IN",
+  "keywords": ["budget", "savings", "investing", "money"],
+  "total_budget": 1500,
+  "max_price_per_post": 250,
+  "target_cpf": 0.6,
+  "shortlist_size": 50
+}

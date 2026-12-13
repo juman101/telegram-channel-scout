@@ -1,0 +1,8 @@
+# Override any number from src/scout/config.py. Run with: scout run brief.json --settings examples/settings.yaml
+weights:
+  fit: 0.4
+  quality: 0.2
+  risk: 0.25
+  price: 0.15
+exclude_high_risk: true
+follow_rate: 0.006

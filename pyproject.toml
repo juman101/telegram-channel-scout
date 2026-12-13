@@ -1,0 +1,49 @@
+[project]
+name = "scout"
+version = "0.1.0"
+description = "Find Telegram channels for an ad campaign: topic fit, quality, fraud flags, CPM/CPF forecast and a ranked, explainable shortlist."
+readme = "README.md"
+authors = [{ name = "juman101" }]
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20.0",
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "scikit-learn>=1.10.0",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.56.0",
+]
+
+[project.optional-dependencies]
+telegram = [
+    "telethon>=1.46.0",
+]
+sheets = [
+    "gspread>=6.2.1",
+]
+queue = [
+    "redis>=8.2.0",
+    "rq>=3.1.0",
+]
+postgres = [
+    "psycopg[binary]>=3.3.10",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+scout = "scout.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

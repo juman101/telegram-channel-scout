@@ -1,0 +1,3182 @@
+{
+  "brief": {
+    "product": "Expense tracking and budgeting app for salaried professionals",
+    "topic": "personal finance",
+    "audience": "Salaried professionals aged 22-40 in India who want to save and invest more",
+    "language": "en",
+    "geo": "IN",
+    "keywords": [
+      "budget",
+      "savings",
+      "investing",
+      "money"
+    ],
+    "total_budget": 1500.0,
+    "max_price_per_post": 250.0,
+    "target_cpf": 0.6,
+    "shortlist_size": 50
+  },
+  "channels": [
+    {
+      "username": "money_mindset_6",
+      "title": "Money Mindset 6",
+      "subscribers": 29045,
+      "score": 84.61,
+      "rank": 1,
+      "fit": {
+        "score": 0.9127,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3653.0,
+        "er": 0.12577035634360476,
+        "err": 0.13691599242554656,
+        "view_cv": 0.3439159493583525,
+        "ad_share": 0.125,
+        "posts_per_day": 3.5953608572409763,
+        "age_days": 866,
+        "growth_30d": 0.009858030476587178,
+        "score": 0.8012,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 27.77,
+        "price_source": "catalog",
+        "cpm": 7.6,
+        "expected_followers": 29.2,
+        "cpf": 0.95,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 31.94,
+        "quality": 20.03,
+        "risk": 20.0,
+        "price": 12.63
+      },
+      "explanation": "Fit 91% (lexical match). Reach 13% of 29,045 subscribers (~3,653 views/post). Fraud risk low. Price $28/post (catalog), CPM $7.60, CPF $0.95 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_292",
+      "title": "Frugal Life",
+      "subscribers": 6564,
+      "score": 83.24,
+      "rank": 2,
+      "fit": {
+        "score": 0.659,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2087.0,
+        "er": 0.31794637416209626,
+        "err": 0.33334475929311397,
+        "view_cv": 0.3255552314775035,
+        "ad_share": 0.175,
+        "posts_per_day": 1.660213643703292,
+        "age_days": 2480,
+        "growth_30d": 0.04224233762108941,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 13.2,
+        "price_source": "catalog",
+        "cpm": 6.32,
+        "expected_followers": 16.7,
+        "cpf": 0.791,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 23.06,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 15.17
+      },
+      "explanation": "Fit 66% (lexical match). Reach 32% of 6,564 subscribers (~2,087 views/post). Fraud risk low. Price $13/post (catalog), CPM $6.32, CPF $0.79 (estimated) vs target $0.60."
+    },
+    {
+      "username": "budget_bites_280",
+      "title": "Budget Bites",
+      "subscribers": 25741,
+      "score": 82.22,
+      "rank": 3,
+      "fit": {
+        "score": 0.739,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 6574.5,
+        "er": 0.2554096577444544,
+        "err": 0.24964162231459538,
+        "view_cv": 0.31475931869807383,
+        "ad_share": 0.05,
+        "posts_per_day": 3.0295460944863994,
+        "age_days": 2498,
+        "growth_30d": 0.024560424225509348,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 55.6,
+        "price_source": "catalog",
+        "cpm": 8.46,
+        "expected_followers": 52.6,
+        "cpf": 1.057,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 25.86,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 11.35
+      },
+      "explanation": "Fit 74% (lexical match). Reach 26% of 25,741 subscribers (~6,574 views/post). Fraud risk low. Price $56/post (catalog), CPM $8.46, CPF $1.06 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_224",
+      "title": "Frugal Life",
+      "subscribers": 5750,
+      "score": 81.5,
+      "rank": 4,
+      "fit": {
+        "score": 0.7631,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1402.0,
+        "er": 0.24382608695652175,
+        "err": 0.2529391304347826,
+        "view_cv": 0.3404285179857672,
+        "ad_share": 0.35,
+        "posts_per_day": 1.0685177070474272,
+        "age_days": 727,
+        "growth_30d": 0.04533042053522665,
+        "score": 0.9651,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 12.62,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 11.2,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 26.71,
+        "quality": 24.13,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 76% (lexical match). Reach 24% of 5,750 subscribers (~1,402 views/post). Fraud risk low. Price $13/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "invest_simple_136",
+      "title": "Invest Simple",
+      "subscribers": 22879,
+      "score": 81.3,
+      "rank": 5,
+      "fit": {
+        "score": 0.8214,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3936.5,
+        "er": 0.17205734516368723,
+        "err": 0.18475894925477512,
+        "view_cv": 0.37604959475797456,
+        "ad_share": 0.15,
+        "posts_per_day": 2.436630915794416,
+        "age_days": 982,
+        "growth_30d": 0.024671939600934747,
+        "score": 0.8753,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 35.43,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 31.5,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 28.75,
+        "quality": 21.88,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 82% (lexical match). Reach 17% of 22,879 subscribers (~3,936 views/post). Fraud risk low. Price $35/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "invest_simple_300",
+      "title": "Invest Simple 300",
+      "subscribers": 7233,
+      "score": 80.76,
+      "rank": 6,
+      "fit": {
+        "score": 0.8485,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 976.5,
+        "er": 0.13500622148486105,
+        "err": 0.14593184017696667,
+        "view_cv": 0.3779892202943768,
+        "ad_share": 0.025,
+        "posts_per_day": 1.4460796948497778,
+        "age_days": 276,
+        "growth_30d": 0.026244857426585333,
+        "score": 0.816,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 8.79,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 7.8,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 29.7,
+        "quality": 20.4,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 85% (lexical match). Reach 14% of 7,233 subscribers (~976 views/post). Fraud risk low. Price $9/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_320",
+      "title": "Smart Savings Daily",
+      "subscribers": 37171,
+      "score": 80.59,
+      "rank": 7,
+      "fit": {
+        "score": 0.6699,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 5091.0,
+        "er": 0.1369616098571467,
+        "err": 0.13970635710634635,
+        "view_cv": 0.2760969565751549,
+        "ad_share": 0.3,
+        "posts_per_day": 2.043221175698426,
+        "age_days": 1511,
+        "growth_30d": 0.03893454077924982,
+        "score": 0.8191,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 38.11,
+        "price_source": "catalog",
+        "cpm": 7.49,
+        "expected_followers": 40.7,
+        "cpf": 0.72,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 23.45,
+        "quality": 20.48,
+        "risk": 20.0,
+        "price": 16.67
+      },
+      "explanation": "Fit 67% (lexical match). Reach 14% of 37,171 subscribers (~5,091 views/post). Fraud risk low. Price $38/post (catalog), CPM $7.49, CPF $0.72 (historical) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_180",
+      "title": "Paisa Talks 180",
+      "subscribers": 21079,
+      "score": 79.18,
+      "rank": 8,
+      "fit": {
+        "score": 0.6783,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 5723.5,
+        "er": 0.271526163480241,
+        "err": 0.27488258456283504,
+        "view_cv": 0.3036071629083566,
+        "ad_share": 0.225,
+        "posts_per_day": 3.4150347221861916,
+        "age_days": 1566,
+        "growth_30d": 0.029742686625574798,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 52.66,
+        "price_source": "catalog",
+        "cpm": 9.2,
+        "expected_followers": 45.8,
+        "cpf": 1.15,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 23.74,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.43
+      },
+      "explanation": "Fit 68% (lexical match). Reach 27% of 21,079 subscribers (~5,724 views/post). Fraud risk low. Price $53/post (catalog), CPM $9.20, CPF $1.15 (estimated) vs target $0.60."
+    },
+    {
+      "username": "budget_bites_24",
+      "title": "Budget Bites 24",
+      "subscribers": 15242,
+      "score": 78.5,
+      "rank": 9,
+      "fit": {
+        "score": 0.5864,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3319.0,
+        "er": 0.21775357564624065,
+        "err": 0.23079976381052356,
+        "view_cv": 0.28122523019963835,
+        "ad_share": 0.025,
+        "posts_per_day": 2.8076113490851755,
+        "age_days": 737,
+        "growth_30d": 0.04328235936646641,
+        "score": 0.9484,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 22.33,
+        "price_source": "catalog",
+        "cpm": 6.73,
+        "expected_followers": 26.6,
+        "cpf": 0.841,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 20.52,
+        "quality": 23.71,
+        "risk": 20.0,
+        "price": 14.27
+      },
+      "explanation": "Fit 59% (lexical match). Reach 22% of 15,242 subscribers (~3,319 views/post). Fraud risk low. Price $22/post (catalog), CPM $6.73, CPF $0.84 (estimated) vs target $0.60."
+    },
+    {
+      "username": "finance_fridays_324",
+      "title": "Finance Fridays 324",
+      "subscribers": 6729,
+      "score": 77.86,
+      "rank": 10,
+      "fit": {
+        "score": 0.634,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2199.0,
+        "er": 0.32679447168970127,
+        "err": 0.34866250557289347,
+        "view_cv": 0.31179759735462087,
+        "ad_share": 0.125,
+        "posts_per_day": 1.9700832481085249,
+        "age_days": 2051,
+        "growth_30d": 0.0031423013616639233,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 19.79,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 17.6,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.19,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 63% (lexical match). Reach 33% of 6,729 subscribers (~2,199 views/post). Fraud risk low. Price $20/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_184",
+      "title": "Money Mindset",
+      "subscribers": 26839,
+      "score": 77.61,
+      "rank": 11,
+      "fit": {
+        "score": 0.526,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7826.5,
+        "er": 0.29160922538097545,
+        "err": 0.2908034949141175,
+        "view_cv": 0.3242842926707509,
+        "ad_share": 0.075,
+        "posts_per_day": 3.799597063955154,
+        "age_days": 878,
+        "growth_30d": 0.03209316626950573,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 52.88,
+        "price_source": "catalog",
+        "cpm": 6.76,
+        "expected_followers": 62.6,
+        "cpf": 0.845,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 18.41,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 14.2
+      },
+      "explanation": "Fit 53% (lexical match). Reach 29% of 26,839 subscribers (~7,826 views/post). Fraud risk low. Price $53/post (catalog), CPM $6.76, CPF $0.84 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_108",
+      "title": "Money Mindset 108",
+      "subscribers": 32893,
+      "score": 77.38,
+      "rank": 12,
+      "fit": {
+        "score": 0.6204,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 9304.0,
+        "er": 0.28285653482503875,
+        "err": 0.30255069467667894,
+        "view_cv": 0.340862654190753,
+        "ad_share": 0.075,
+        "posts_per_day": 1.3995483840544507,
+        "age_days": 1522,
+        "growth_30d": 0.022053563096830382,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 83.74,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 74.4,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 21.71,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 62% (lexical match). Reach 28% of 32,893 subscribers (~9,304 views/post). Fraud risk low. Price $84/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_276",
+      "title": "Money Mindset 276",
+      "subscribers": 31313,
+      "score": 77.38,
+      "rank": 13,
+      "fit": {
+        "score": 0.6295,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7314.0,
+        "er": 0.23357710854916489,
+        "err": 0.23879379171590073,
+        "view_cv": 0.3257132839341473,
+        "ad_share": 0.2,
+        "posts_per_day": 1.3696719991785258,
+        "age_days": 422,
+        "growth_30d": 0.040786453308493294,
+        "score": 0.9737,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 63.75,
+        "price_source": "catalog",
+        "cpm": 8.72,
+        "expected_followers": 58.5,
+        "cpf": 1.09,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.03,
+        "quality": 24.34,
+        "risk": 20.0,
+        "price": 11.01
+      },
+      "explanation": "Fit 63% (lexical match). Reach 23% of 31,313 subscribers (~7,314 views/post). Fraud risk low. Price $64/post (catalog), CPM $8.72, CPF $1.09 (estimated) vs target $0.60."
+    },
+    {
+      "username": "coin_notes_330",
+      "title": "Coin Notes 330",
+      "subscribers": 4588,
+      "score": 77.05,
+      "rank": 14,
+      "fit": {
+        "score": 0.6455,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 931.0,
+        "er": 0.20292066259808195,
+        "err": 0.20498583260680034,
+        "view_cv": 0.34300904633884405,
+        "ad_share": 0.05,
+        "posts_per_day": 3.0496557072454777,
+        "age_days": 1730,
+        "growth_30d": 0.03288288288288288,
+        "score": 0.9247,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 7.88,
+        "price_source": "catalog",
+        "cpm": 8.46,
+        "expected_followers": 7.4,
+        "cpf": 1.058,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.59,
+        "quality": 23.12,
+        "risk": 20.0,
+        "price": 11.34
+      },
+      "explanation": "Fit 65% (lexical match). Reach 20% of 4,588 subscribers (~931 views/post). Fraud risk low. Price $8/post (catalog), CPM $8.46, CPF $1.06 (estimated) vs target $0.60."
+    },
+    {
+      "username": "invest_simple_84",
+      "title": "Invest Simple 84",
+      "subscribers": 6339,
+      "score": 76.2,
+      "rank": 15,
+      "fit": {
+        "score": 0.7828,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 420.0,
+        "er": 0.06625650733554188,
+        "err": 0.0691749487300836,
+        "view_cv": 0.3292684530555622,
+        "ad_share": 0.075,
+        "posts_per_day": 1.3245771083691549,
+        "age_days": 409,
+        "growth_30d": 0.008100381194409149,
+        "score": 0.706,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.2,
+        "reasons": [
+          "low reach for the size: 6.6% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 2.66,
+        "price_source": "catalog",
+        "cpm": 6.33,
+        "expected_followers": 3.4,
+        "cpf": 0.792,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 27.4,
+        "quality": 17.65,
+        "risk": 16.0,
+        "price": 15.15
+      },
+      "explanation": "Fit 78% (lexical match). Reach 7% of 6,339 subscribers (~420 views/post). Fraud risk low: low reach for the size: 6.6% of subscribers see a post. Price $3/post (catalog), CPM $6.33, CPF $0.79 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_186",
+      "title": "Wealth Weekly 186",
+      "subscribers": 24438,
+      "score": 76.13,
+      "rank": 16,
+      "fit": {
+        "score": 0.6628,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4442.0,
+        "er": 0.18176610197233817,
+        "err": 0.20352320157132334,
+        "view_cv": 0.391225342932019,
+        "ad_share": 0.175,
+        "posts_per_day": 2.822191990184071,
+        "age_days": 587,
+        "growth_30d": 0.01300148588410104,
+        "score": 0.8908,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 39.98,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 35.5,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 23.2,
+        "quality": 22.27,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 66% (lexical match). Reach 18% of 24,438 subscribers (~4,442 views/post). Fraud risk low. Price $40/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_222",
+      "title": "Paisa Talks 222",
+      "subscribers": 12673,
+      "score": 75.53,
+      "rank": 17,
+      "fit": {
+        "score": 0.6473,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3484.0,
+        "er": 0.27491517399195137,
+        "err": 0.27196599068886607,
+        "view_cv": 0.3236591144830968,
+        "ad_share": 0.275,
+        "posts_per_day": 2.104099198800035,
+        "age_days": 1281,
+        "growth_30d": 0.010678141684596382,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 42.44,
+        "price_source": "catalog",
+        "cpm": 12.18,
+        "expected_followers": 27.9,
+        "cpf": 1.523,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.66,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 7.88
+      },
+      "explanation": "Fit 65% (lexical match). Reach 27% of 12,673 subscribers (~3,484 views/post). Fraud risk low. Price $42/post (catalog), CPM $12.18, CPF $1.52 (estimated) vs target $0.60."
+    },
+    {
+      "username": "rupee_wise_200",
+      "title": "Rupee Wise",
+      "subscribers": 7441,
+      "score": 75.29,
+      "rank": 18,
+      "fit": {
+        "score": 0.5002,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2743.5,
+        "er": 0.3687004434887784,
+        "err": 0.39109998656094613,
+        "view_cv": 0.36927082753144436,
+        "ad_share": 0.225,
+        "posts_per_day": 3.873504480573972,
+        "age_days": 247,
+        "growth_30d": 0.03752266703863858,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 20.6,
+        "price_source": "catalog",
+        "cpm": 7.51,
+        "expected_followers": 21.9,
+        "cpf": 0.939,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 17.51,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 12.78
+      },
+      "explanation": "Fit 50% (lexical match). Reach 37% of 7,441 subscribers (~2,744 views/post). Fraud risk low. Price $21/post (catalog), CPM $7.51, CPF $0.94 (estimated) vs target $0.60."
+    },
+    {
+      "username": "invest_simple_294",
+      "title": "Invest Simple 294",
+      "subscribers": 10122,
+      "score": 75.29,
+      "rank": 19,
+      "fit": {
+        "score": 0.7565,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 797.0,
+        "er": 0.07873937956925509,
+        "err": 0.08260966212211025,
+        "view_cv": 0.32434819727279135,
+        "ad_share": 0.225,
+        "posts_per_day": 3.455892317308976,
+        "age_days": 1777,
+        "growth_30d": 0.02849609573065612,
+        "score": 0.726,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 7.17,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 6.4,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 26.48,
+        "quality": 18.15,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 76% (lexical match). Reach 8% of 10,122 subscribers (~797 views/post). Fraud risk low. Price $7/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_68",
+      "title": "Paisa Talks",
+      "subscribers": 4861,
+      "score": 75.26,
+      "rank": 20,
+      "fit": {
+        "score": 0.5556,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1551.5,
+        "er": 0.3191730096687924,
+        "err": 0.33488479736679694,
+        "view_cv": 0.32610761340855676,
+        "ad_share": 0.0,
+        "posts_per_day": 1.0716604665937044,
+        "age_days": 1619,
+        "growth_30d": 0.025522041763341066,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 11.25,
+        "price_source": "catalog",
+        "cpm": 7.25,
+        "expected_followers": 12.4,
+        "cpf": 1.11,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 19.45,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.81
+      },
+      "explanation": "Fit 56% (lexical match). Reach 32% of 4,861 subscribers (~1,552 views/post). Fraud risk low. Price $11/post (catalog), CPM $7.25, CPF $1.11 (historical) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_246",
+      "title": "Frugal Life 246",
+      "subscribers": 19855,
+      "score": 75.12,
+      "rank": 21,
+      "fit": {
+        "score": 0.6403,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4183.5,
+        "er": 0.21070259380508688,
+        "err": 0.23194787207252582,
+        "view_cv": 0.3491138831798408,
+        "ad_share": 0.075,
+        "posts_per_day": 2.1507463583961166,
+        "age_days": 1761,
+        "growth_30d": 0.01720518203697066,
+        "score": 0.9371,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 43.26,
+        "price_source": "catalog",
+        "cpm": 10.34,
+        "expected_followers": 33.5,
+        "cpf": 1.293,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.41,
+        "quality": 23.43,
+        "risk": 20.0,
+        "price": 9.28
+      },
+      "explanation": "Fit 64% (lexical match). Reach 21% of 19,855 subscribers (~4,184 views/post). Fraud risk low. Price $43/post (catalog), CPM $10.34, CPF $1.29 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_120",
+      "title": "Paisa Talks 120",
+      "subscribers": 49776,
+      "score": 75.09,
+      "rank": 22,
+      "fit": {
+        "score": 0.6407,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7368.0,
+        "er": 0.14802314368370298,
+        "err": 0.15398334538733527,
+        "view_cv": 0.3472370317084736,
+        "ad_share": 0.125,
+        "posts_per_day": 2.8118839043818946,
+        "age_days": 1739,
+        "growth_30d": 0.026826802038836955,
+        "score": 0.8368,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 60.26,
+        "price_source": "catalog",
+        "cpm": 8.18,
+        "expected_followers": 58.9,
+        "cpf": 1.022,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 22.42,
+        "quality": 20.92,
+        "risk": 20.0,
+        "price": 11.74
+      },
+      "explanation": "Fit 64% (lexical match). Reach 15% of 49,776 subscribers (~7,368 views/post). Fraud risk low. Price $60/post (catalog), CPM $8.18, CPF $1.02 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_76",
+      "title": "Frugal Life",
+      "subscribers": 28300,
+      "score": 75.01,
+      "rank": 23,
+      "fit": {
+        "score": 0.4988,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7260.0,
+        "er": 0.25653710247349826,
+        "err": 0.27817579505300355,
+        "view_cv": 0.33433783295103237,
+        "ad_share": 0.175,
+        "posts_per_day": 3.1003370972078983,
+        "age_days": 1063,
+        "growth_30d": 0.04113830728398703,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 55.53,
+        "price_source": "catalog",
+        "cpm": 7.65,
+        "expected_followers": 58.1,
+        "cpf": 0.956,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 17.46,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 12.55
+      },
+      "explanation": "Fit 50% (lexical match). Reach 26% of 28,300 subscribers (~7,260 views/post). Fraud risk low. Price $56/post (catalog), CPM $7.65, CPF $0.96 (estimated) vs target $0.60."
+    },
+    {
+      "username": "finance_fridays_204",
+      "title": "Finance Fridays 204",
+      "subscribers": 2416,
+      "score": 74.74,
+      "rank": 24,
+      "fit": {
+        "score": 0.4658,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 653.5,
+        "er": 0.27048841059602646,
+        "err": 0.2953435430463576,
+        "view_cv": 0.3220519612381403,
+        "ad_share": 0.125,
+        "posts_per_day": 3.2349082065999495,
+        "age_days": 459,
+        "growth_30d": 0.01682085786375105,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 4.67,
+        "price_source": "catalog",
+        "cpm": 7.15,
+        "expected_followers": 5.2,
+        "cpf": 0.893,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 16.3,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 13.44
+      },
+      "explanation": "Fit 47% (lexical match). Reach 27% of 2,416 subscribers (~654 views/post). Fraud risk low. Price $5/post (catalog), CPM $7.15, CPF $0.89 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_342",
+      "title": "Frugal Life 342",
+      "subscribers": 67312,
+      "score": 74.51,
+      "rank": 25,
+      "fit": {
+        "score": 0.5781,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 19181.5,
+        "er": 0.28496404801521275,
+        "err": 0.3199760072498217,
+        "view_cv": 0.3638184757319665,
+        "ad_share": 0.125,
+        "posts_per_day": 3.998283263911676,
+        "age_days": 696,
+        "growth_30d": 0.020019398054132696,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 198.52,
+        "price_source": "catalog",
+        "cpm": 10.35,
+        "expected_followers": 153.5,
+        "cpf": 1.294,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 20.23,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 9.27
+      },
+      "explanation": "Fit 58% (lexical match). Reach 28% of 67,312 subscribers (~19,182 views/post). Fraud risk low. Price $199/post (catalog), CPM $10.35, CPF $1.29 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_228",
+      "title": "Wealth Weekly 228",
+      "subscribers": 19278,
+      "score": 74.48,
+      "rank": 26,
+      "fit": {
+        "score": 0.546,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4678.0,
+        "er": 0.24266002697375247,
+        "err": 0.26635802469135805,
+        "view_cv": 0.4392399563053666,
+        "ad_share": 0.1,
+        "posts_per_day": 1.2462823756377954,
+        "age_days": 636,
+        "growth_30d": 0.02568320509418944,
+        "score": 0.9883,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 42.1,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 37.4,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 19.11,
+        "quality": 24.71,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 55% (lexical match). Reach 24% of 19,278 subscribers (~4,678 views/post). Fraud risk low. Price $42/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_30",
+      "title": "Frugal Life 30",
+      "subscribers": 32988,
+      "score": 74.24,
+      "rank": 27,
+      "fit": {
+        "score": 0.601,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 10863.0,
+        "er": 0.32930156420516554,
+        "err": 0.35330953680126104,
+        "view_cv": 0.32465900839486406,
+        "ad_share": 0.15,
+        "posts_per_day": 2.8813406664261376,
+        "age_days": 2287,
+        "growth_30d": 0.026711860190310344,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 127.17,
+        "price_source": "catalog",
+        "cpm": 11.71,
+        "expected_followers": 86.9,
+        "cpf": 1.463,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 21.03,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 8.2
+      },
+      "explanation": "Fit 60% (lexical match). Reach 33% of 32,988 subscribers (~10,863 views/post). Fraud risk low. Price $127/post (catalog), CPM $11.71, CPF $1.46 (estimated) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_188",
+      "title": "Smart Savings Daily",
+      "subscribers": 16068,
+      "score": 73.85,
+      "rank": 28,
+      "fit": {
+        "score": 0.5667,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3422.0,
+        "er": 0.2129698780184217,
+        "err": 0.23446135175504107,
+        "view_cv": 0.37883589394670647,
+        "ad_share": 0.15,
+        "posts_per_day": 1.6566578473161582,
+        "age_days": 2305,
+        "growth_30d": 0.03400705806865576,
+        "score": 0.9408,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 31.29,
+        "price_source": "catalog",
+        "cpm": 9.14,
+        "expected_followers": 27.4,
+        "cpf": 1.143,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 19.83,
+        "quality": 23.52,
+        "risk": 20.0,
+        "price": 10.5
+      },
+      "explanation": "Fit 57% (lexical match). Reach 21% of 16,068 subscribers (~3,422 views/post). Fraud risk low. Price $31/post (catalog), CPM $9.14, CPF $1.14 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_392",
+      "title": "Paisa Talks",
+      "subscribers": 6034,
+      "score": 73.8,
+      "rank": 29,
+      "fit": {
+        "score": 0.4693,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1696.0,
+        "er": 0.28107391448458735,
+        "err": 0.3051334106728538,
+        "view_cv": 0.33383455457893507,
+        "ad_share": 0.0,
+        "posts_per_day": 1.226134798929852,
+        "age_days": 1548,
+        "growth_30d": 0.0285031575354156,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 12.23,
+        "price_source": "catalog",
+        "cpm": 7.21,
+        "expected_followers": 13.6,
+        "cpf": 0.97,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 16.43,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 12.37
+      },
+      "explanation": "Fit 47% (lexical match). Reach 28% of 6,034 subscribers (~1,696 views/post). Fraud risk low. Price $12/post (catalog), CPM $7.21, CPF $0.97 (historical) vs target $0.60."
+    },
+    {
+      "username": "budget_bites_212",
+      "title": "Budget Bites",
+      "subscribers": 31573,
+      "score": 73.65,
+      "rank": 30,
+      "fit": {
+        "score": 0.4487,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 8519.5,
+        "er": 0.2698349855889526,
+        "err": 0.29203987584328384,
+        "view_cv": 0.3987967718801239,
+        "ad_share": 0.175,
+        "posts_per_day": 2.78658553853743,
+        "age_days": 1632,
+        "growth_30d": 0.020219284101902612,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 63.21,
+        "price_source": "catalog",
+        "cpm": 7.42,
+        "expected_followers": 68.2,
+        "cpf": 0.927,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 15.7,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 12.94
+      },
+      "explanation": "Fit 45% (lexical match). Reach 27% of 31,573 subscribers (~8,520 views/post). Fraud risk low. Price $63/post (catalog), CPM $7.42, CPF $0.93 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_160",
+      "title": "Money Mindset",
+      "subscribers": 5751,
+      "score": 73.61,
+      "rank": 31,
+      "fit": {
+        "score": 0.6052,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 974.0,
+        "er": 0.16936185011302382,
+        "err": 0.17264388801947486,
+        "view_cv": 0.36621053693032485,
+        "ad_share": 0.075,
+        "posts_per_day": 1.4883785625093982,
+        "age_days": 2158,
+        "growth_30d": 0.016248675379724478,
+        "score": 0.871,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 8.77,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 7.8,
+        "cpf": 1.126,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 21.18,
+        "quality": 21.77,
+        "risk": 20.0,
+        "price": 10.66
+      },
+      "explanation": "Fit 61% (lexical match). Reach 17% of 5,751 subscribers (~974 views/post). Fraud risk low. Price $9/post (estimated), CPM $9.00, CPF $1.13 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_52",
+      "title": "Wealth Weekly",
+      "subscribers": 1914,
+      "score": 73.57,
+      "rank": 32,
+      "fit": {
+        "score": 0.5234,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 468.0,
+        "er": 0.2445141065830721,
+        "err": 0.25646551724137934,
+        "view_cv": 0.36853669239696585,
+        "ad_share": 0.1,
+        "posts_per_day": 2.040517206331488,
+        "age_days": 394,
+        "growth_30d": 0.027926960257787327,
+        "score": 0.9912,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 4.29,
+        "price_source": "catalog",
+        "cpm": 9.17,
+        "expected_followers": 3.7,
+        "cpf": 1.146,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 18.32,
+        "quality": 24.78,
+        "risk": 20.0,
+        "price": 10.47
+      },
+      "explanation": "Fit 52% (lexical match). Reach 24% of 1,914 subscribers (~468 views/post). Fraud risk low. Price $4/post (catalog), CPM $9.17, CPF $1.15 (estimated) vs target $0.60."
+    },
+    {
+      "username": "budget_bites_18",
+      "title": "Budget Bites 18",
+      "subscribers": 17868,
+      "score": 73.34,
+      "rank": 33,
+      "fit": {
+        "score": 0.4645,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4900.0,
+        "er": 0.2742332661741661,
+        "err": 0.295095981643161,
+        "view_cv": 0.35769840056955304,
+        "ad_share": 0.325,
+        "posts_per_day": 0.8907842616702165,
+        "age_days": 2398,
+        "growth_30d": 0.013243533872884714,
+        "score": 0.9875,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 37.95,
+        "price_source": "catalog",
+        "cpm": 7.74,
+        "expected_followers": 39.2,
+        "cpf": 0.968,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 16.26,
+        "quality": 24.69,
+        "risk": 20.0,
+        "price": 12.4
+      },
+      "explanation": "Fit 46% (lexical match). Reach 27% of 17,868 subscribers (~4,900 views/post). Fraud risk low. Price $38/post (catalog), CPM $7.74, CPF $0.97 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_64",
+      "title": "Money Mindset",
+      "subscribers": 50095,
+      "score": 73.34,
+      "rank": 34,
+      "fit": {
+        "score": 0.8676,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3007.5,
+        "er": 0.06003593172971355,
+        "err": 0.06311957281165785,
+        "view_cv": 0.3670349178024179,
+        "ad_share": 0.075,
+        "posts_per_day": 2.9684472350830333,
+        "age_days": 489,
+        "growth_30d": 0.015671883869921337,
+        "score": 0.6961,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.2,
+        "reasons": [
+          "low reach for the size: 6.0% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 30.18,
+        "price_source": "catalog",
+        "cpm": 10.03,
+        "expected_followers": 24.1,
+        "cpf": 1.254,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 30.37,
+        "quality": 17.4,
+        "risk": 16.0,
+        "price": 9.57
+      },
+      "explanation": "Fit 87% (lexical match). Reach 6% of 50,095 subscribers (~3,008 views/post). Fraud risk low: low reach for the size: 6.0% of subscribers see a post. Price $30/post (catalog), CPM $10.03, CPF $1.25 (estimated) vs target $0.60."
+    },
+    {
+      "username": "rupee_wise_344",
+      "title": "Rupee Wise",
+      "subscribers": 3939,
+      "score": 73.32,
+      "rank": 35,
+      "fit": {
+        "score": 0.6135,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 643.5,
+        "er": 0.16336633663366337,
+        "err": 0.1674092409240924,
+        "view_cv": 0.2978312702404733,
+        "ad_share": 0.1,
+        "posts_per_day": 3.980210999785905,
+        "age_days": 2106,
+        "growth_30d": 0.010512820512820513,
+        "score": 0.8614,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 5.99,
+        "price_source": "catalog",
+        "cpm": 9.31,
+        "expected_followers": 5.1,
+        "cpf": 1.164,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 21.47,
+        "quality": 21.54,
+        "risk": 20.0,
+        "price": 10.31
+      },
+      "explanation": "Fit 61% (lexical match). Reach 16% of 3,939 subscribers (~644 views/post). Fraud risk low. Price $6/post (catalog), CPM $9.31, CPF $1.16 (estimated) vs target $0.60."
+    },
+    {
+      "username": "coin_notes_66",
+      "title": "Coin Notes 66",
+      "subscribers": 14839,
+      "score": 72.86,
+      "rank": 36,
+      "fit": {
+        "score": 0.4912,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3991.0,
+        "er": 0.26895343351977896,
+        "err": 0.28425432980659077,
+        "view_cv": 0.27810658447221914,
+        "ad_share": 0.25,
+        "posts_per_day": 3.310215342335909,
+        "age_days": 2081,
+        "growth_30d": 0.0355894280520207,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 35.92,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 31.9,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 17.19,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 49% (lexical match). Reach 27% of 14,839 subscribers (~3,991 views/post). Fraud risk low. Price $36/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "money_mindset_128",
+      "title": "Money Mindset",
+      "subscribers": 14162,
+      "score": 72.72,
+      "rank": 37,
+      "fit": {
+        "score": 0.5451,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3564.5,
+        "er": 0.2516946758932354,
+        "err": 0.26705797203784776,
+        "view_cv": 0.23995377354525824,
+        "ad_share": 0.175,
+        "posts_per_day": 3.7984027826274174,
+        "age_days": 2064,
+        "growth_30d": 0.037875457875457874,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 39.59,
+        "price_source": "catalog",
+        "cpm": 11.11,
+        "expected_followers": 28.5,
+        "cpf": 1.388,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 19.08,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 8.65
+      },
+      "explanation": "Fit 55% (lexical match). Reach 25% of 14,162 subscribers (~3,564 views/post). Fraud risk low. Price $40/post (catalog), CPM $11.11, CPF $1.39 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_164",
+      "title": "Paisa Talks",
+      "subscribers": 7887,
+      "score": 72.61,
+      "rank": 38,
+      "fit": {
+        "score": 0.4841,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2470.0,
+        "er": 0.3131735767719031,
+        "err": 0.347895270698618,
+        "view_cv": 0.3596631779076961,
+        "ad_share": 0.25,
+        "posts_per_day": 3.6130693052267624,
+        "age_days": 1319,
+        "growth_30d": 0.048023348368267445,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 22.23,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 19.8,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 16.94,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 48% (lexical match). Reach 31% of 7,887 subscribers (~2,470 views/post). Fraud risk low. Price $22/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "rupee_wise_352",
+      "title": "Rupee Wise",
+      "subscribers": 12109,
+      "score": 72.36,
+      "rank": 39,
+      "fit": {
+        "score": 0.5373,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3890.5,
+        "er": 0.32128994962424645,
+        "err": 0.3548971839127921,
+        "view_cv": 0.30101287944049054,
+        "ad_share": 0.1,
+        "posts_per_day": 1.5187452882933106,
+        "age_days": 986,
+        "growth_30d": 0.02398586096616731,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 43.67,
+        "price_source": "catalog",
+        "cpm": 11.22,
+        "expected_followers": 31.1,
+        "cpf": 1.403,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 18.81,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 8.55
+      },
+      "explanation": "Fit 54% (lexical match). Reach 32% of 12,109 subscribers (~3,890 views/post). Fraud risk low. Price $44/post (catalog), CPM $11.22, CPF $1.40 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_60",
+      "title": "Paisa Talks 60",
+      "subscribers": 17014,
+      "score": 72.1,
+      "rank": 40,
+      "fit": {
+        "score": 0.5254,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 5772.5,
+        "er": 0.3392794169507464,
+        "err": 0.35487686611026215,
+        "view_cv": 0.3351979434279771,
+        "ad_share": 0.125,
+        "posts_per_day": 1.36344046086663,
+        "age_days": 495,
+        "growth_30d": 0.018164378634374437,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 63.61,
+        "price_source": "catalog",
+        "cpm": 11.02,
+        "expected_followers": 46.2,
+        "cpf": 1.377,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 18.39,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 8.71
+      },
+      "explanation": "Fit 53% (lexical match). Reach 34% of 17,014 subscribers (~5,772 views/post). Fraud risk low. Price $64/post (catalog), CPM $11.02, CPF $1.38 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_152",
+      "title": "Frugal Life",
+      "subscribers": 6609,
+      "score": 71.82,
+      "rank": 41,
+      "fit": {
+        "score": 0.4616,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2000.0,
+        "er": 0.30261764260856405,
+        "err": 0.32299894083825087,
+        "view_cv": 0.37628472554510184,
+        "ad_share": 0.125,
+        "posts_per_day": 1.342727091896314,
+        "age_days": 681,
+        "growth_30d": 0.013228734040916783,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 18.0,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 16.0,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 16.16,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 46% (lexical match). Reach 30% of 6,609 subscribers (~2,000 views/post). Fraud risk low. Price $18/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_116",
+      "title": "Paisa Talks",
+      "subscribers": 52070,
+      "score": 71.05,
+      "rank": 42,
+      "fit": {
+        "score": 0.5003,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 10253.5,
+        "er": 0.19691761090839255,
+        "err": 0.2134155943921644,
+        "view_cv": 0.3390096409728858,
+        "ad_share": 0.2,
+        "posts_per_day": 1.2433502154601006,
+        "age_days": 601,
+        "growth_30d": 0.23861176526558672,
+        "score": 0.9151,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 92.28,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 82.0,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 17.51,
+        "quality": 22.88,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 50% (lexical match). Reach 20% of 52,070 subscribers (~10,254 views/post). Fraud risk low. Price $92/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "rupee_wise_234",
+      "title": "Rupee Wise 234",
+      "subscribers": 46234,
+      "score": 70.95,
+      "rank": 43,
+      "fit": {
+        "score": 0.4565,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 15988.0,
+        "er": 0.34580611671064587,
+        "err": 0.37308203919193667,
+        "view_cv": 0.3658203444624786,
+        "ad_share": 0.225,
+        "posts_per_day": 2.5043957511142314,
+        "age_days": 1061,
+        "growth_30d": 0.026014452473596444,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 153.89,
+        "price_source": "catalog",
+        "cpm": 9.63,
+        "expected_followers": 127.9,
+        "cpf": 1.203,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.98,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 9.98
+      },
+      "explanation": "Fit 46% (lexical match). Reach 35% of 46,234 subscribers (~15,988 views/post). Fraud risk low. Price $154/post (catalog), CPM $9.63, CPF $1.20 (estimated) vs target $0.60."
+    },
+    {
+      "username": "coin_notes_48",
+      "title": "Coin Notes 48",
+      "subscribers": 24428,
+      "score": 70.91,
+      "rank": 44,
+      "fit": {
+        "score": 0.4354,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7779.0,
+        "er": 0.31844604552153266,
+        "err": 0.3445564516129032,
+        "view_cv": 0.26660984336397436,
+        "ad_share": 0.175,
+        "posts_per_day": 2.324832711661886,
+        "age_days": 1727,
+        "growth_30d": 0.03512405427110191,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 70.01,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 62.2,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.24,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 44% (lexical match). Reach 32% of 24,428 subscribers (~7,779 views/post). Fraud risk low. Price $70/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_264",
+      "title": "Smart Savings Daily 264",
+      "subscribers": 39140,
+      "score": 70.84,
+      "rank": 45,
+      "fit": {
+        "score": 0.4335,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 12515.5,
+        "er": 0.3197623914154318,
+        "err": 0.3638598620337251,
+        "view_cv": 0.3702373968273131,
+        "ad_share": 0.075,
+        "posts_per_day": 2.234895859953354,
+        "age_days": 1496,
+        "growth_30d": 0.02229357558670739,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 112.64,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 100.1,
+        "cpf": 1.125,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.17,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.67
+      },
+      "explanation": "Fit 43% (lexical match). Reach 32% of 39,140 subscribers (~12,516 views/post). Fraud risk low. Price $113/post (estimated), CPM $9.00, CPF $1.12 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_172",
+      "title": "Paisa Talks",
+      "subscribers": 40093,
+      "score": 70.17,
+      "rank": 46,
+      "fit": {
+        "score": 0.4891,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 12451.0,
+        "er": 0.31055296435786794,
+        "err": 0.3357375352305889,
+        "view_cv": 0.3412511155012833,
+        "ad_share": 0.15,
+        "posts_per_day": 2.896566361885104,
+        "age_days": 983,
+        "growth_30d": 0.041446619032825927,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 163.36,
+        "price_source": "catalog",
+        "cpm": 13.12,
+        "expected_followers": 99.6,
+        "cpf": 1.49,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 17.12,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 8.05
+      },
+      "explanation": "Fit 49% (lexical match). Reach 31% of 40,093 subscribers (~12,451 views/post). Fraud risk low. Price $163/post (catalog), CPM $13.12, CPF $1.49 (historical) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_360",
+      "title": "Smart Savings Daily 360",
+      "subscribers": 29461,
+      "score": 69.79,
+      "rank": 47,
+      "fit": {
+        "score": 0.4204,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 7680.5,
+        "er": 0.26070058721699874,
+        "err": 0.26203540273582027,
+        "view_cv": 0.33537069653598367,
+        "ad_share": 0.1,
+        "posts_per_day": 0.8224831404053795,
+        "age_days": 1118,
+        "growth_30d": 0.024358705528762143,
+        "score": 1.0,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 73.17,
+        "price_source": "catalog",
+        "cpm": 9.53,
+        "expected_followers": 61.4,
+        "cpf": 1.191,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 14.71,
+        "quality": 25.0,
+        "risk": 20.0,
+        "price": 10.08
+      },
+      "explanation": "Fit 42% (lexical match). Reach 26% of 29,461 subscribers (~7,680 views/post). Fraud risk low. Price $73/post (catalog), CPM $9.53, CPF $1.19 (estimated) vs target $0.60."
+    },
+    {
+      "username": "rupee_wise_0",
+      "title": "Rupee Wise 0",
+      "subscribers": 13400,
+      "score": 69.37,
+      "rank": 48,
+      "fit": {
+        "score": 0.541,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2167.0,
+        "er": 0.16171641791044777,
+        "err": 0.17279664179104479,
+        "view_cv": 0.30534040067077084,
+        "ad_share": 0.2,
+        "posts_per_day": 3.861057886457493,
+        "age_days": 2029,
+        "growth_30d": 0.021773886562618958,
+        "score": 0.8587,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 23.19,
+        "price_source": "catalog",
+        "cpm": 10.7,
+        "expected_followers": 17.3,
+        "cpf": 1.338,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 18.93,
+        "quality": 21.47,
+        "risk": 20.0,
+        "price": 8.97
+      },
+      "explanation": "Fit 54% (lexical match). Reach 16% of 13,400 subscribers (~2,167 views/post). Fraud risk low. Price $23/post (catalog), CPM $10.70, CPF $1.34 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_268",
+      "title": "Wealth Weekly",
+      "subscribers": 35435,
+      "score": 68.4,
+      "rank": 49,
+      "fit": {
+        "score": 0.4371,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 6367.0,
+        "er": 0.1796811062508819,
+        "err": 0.18682023423169183,
+        "view_cv": 0.3049954385893986,
+        "ad_share": 0.15,
+        "posts_per_day": 3.9575729555969863,
+        "age_days": 1274,
+        "growth_30d": 0.029218047294356595,
+        "score": 0.8875,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 56.02,
+        "price_source": "catalog",
+        "cpm": 8.8,
+        "expected_followers": 50.9,
+        "cpf": 1.1,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.3,
+        "quality": 22.19,
+        "risk": 20.0,
+        "price": 10.91
+      },
+      "explanation": "Fit 44% (lexical match). Reach 18% of 35,435 subscribers (~6,367 views/post). Fraud risk low. Price $56/post (catalog), CPM $8.80, CPF $1.10 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_174",
+      "title": "Wealth Weekly 174",
+      "subscribers": 3538,
+      "score": 67.88,
+      "rank": 50,
+      "fit": {
+        "score": 0.4062,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 708.5,
+        "er": 0.2002543810062182,
+        "err": 0.22849067269643866,
+        "view_cv": 0.4437775051547182,
+        "ad_share": 0.175,
+        "posts_per_day": 3.5115926331058147,
+        "age_days": 1036,
+        "growth_30d": 0.03910614525139665,
+        "score": 0.9204,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "low",
+        "score": 0.0,
+        "reasons": []
+      },
+      "price": {
+        "price_per_post": 6.38,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 5.7,
+        "cpf": 1.126,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": true,
+      "components": {
+        "fit": 14.22,
+        "quality": 23.01,
+        "risk": 20.0,
+        "price": 10.66
+      },
+      "explanation": "Fit 41% (lexical match). Reach 20% of 3,538 subscribers (~708 views/post). Fraud risk low. Price $6/post (estimated), CPM $9.00, CPF $1.13 (estimated) vs target $0.60."
+    }
+  ],
+  "considered": 120,
+  "excluded": {
+    "language": 12,
+    "high_risk": 16,
+    "over_price_limit": 1
+  },
+  "flagged": [
+    {
+      "username": "invest_simple_196",
+      "title": "Invest Simple",
+      "subscribers": 13280,
+      "score": 61.63,
+      "rank": 0,
+      "fit": {
+        "score": 1.0,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 817.0,
+        "er": 0.061521084337349395,
+        "err": 0.07038591867469879,
+        "view_cv": 0.4431719081757631,
+        "ad_share": 0.125,
+        "posts_per_day": 3.213612312000089,
+        "age_days": 1191,
+        "growth_30d": 0.8539717995253385,
+        "score": 0.6984,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 80% on 2026-11-17 with no mentions by other channels",
+          "low reach for the size: 6.2% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 7.43,
+        "price_source": "catalog",
+        "cpm": 9.09,
+        "expected_followers": 2.0,
+        "cpf": 3.789,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 35.0,
+        "quality": 17.46,
+        "risk": 6.0,
+        "price": 3.17
+      },
+      "explanation": "Fit 100% (lexical match). Reach 6% of 13,280 subscribers (~817 views/post). Fraud risk high: subscribers jumped 80% on 2026-11-17 with no mentions by other channels; low reach for the size: 6.2% of subscribers see a post. Price $7/post (catalog), CPM $9.09, CPF $3.79 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_304",
+      "title": "Frugal Life",
+      "subscribers": 12668,
+      "score": 52.54,
+      "rank": 0,
+      "fit": {
+        "score": 0.7498,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 842.0,
+        "er": 0.06646668771708242,
+        "err": 0.06936375118408589,
+        "view_cv": 0.29549571844891537,
+        "ad_share": 0.1,
+        "posts_per_day": 0.8816324474720115,
+        "age_days": 2018,
+        "growth_30d": 1.4455598455598455,
+        "score": 0.7063,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 138% on 2026-11-24 with no mentions by other channels",
+          "low reach for the size: 6.6% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 9.19,
+        "price_source": "catalog",
+        "cpm": 10.91,
+        "expected_followers": 2.0,
+        "cpf": 4.548,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 26.24,
+        "quality": 17.66,
+        "risk": 6.0,
+        "price": 2.64
+      },
+      "explanation": "Fit 75% (lexical match). Reach 7% of 12,668 subscribers (~842 views/post). Fraud risk high: subscribers jumped 138% on 2026-11-24 with no mentions by other channels; low reach for the size: 6.6% of subscribers see a post. Price $9/post (catalog), CPM $10.91, CPF $4.55 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_8",
+      "title": "Paisa Talks",
+      "subscribers": 6651,
+      "score": 62.43,
+      "rank": 0,
+      "fit": {
+        "score": 0.7055,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1649.5,
+        "er": 0.24800781837317695,
+        "err": 0.2681288528040896,
+        "view_cv": 0.35193992176135885,
+        "ad_share": 0.15,
+        "posts_per_day": 1.7995266689228036,
+        "age_days": 408,
+        "growth_30d": 0.019310344827586208,
+        "score": 0.9968,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 28% on 2026-10-09 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 16.86,
+        "price_source": "catalog",
+        "cpm": 10.22,
+        "expected_followers": 4.0,
+        "cpf": 4.259,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 24.69,
+        "quality": 24.92,
+        "risk": 10.0,
+        "price": 2.82
+      },
+      "explanation": "Fit 71% (lexical match). Reach 25% of 6,651 subscribers (~1,650 views/post). Fraud risk high: subscribers jumped 28% on 2026-10-09 with no mentions by other channels. Price $17/post (catalog), CPM $10.22, CPF $4.26 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_132",
+      "title": "Paisa Talks 132",
+      "subscribers": 22411,
+      "score": 50.63,
+      "rank": 0,
+      "fit": {
+        "score": 0.6858,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1361.0,
+        "er": 0.060729106242470215,
+        "err": 0.06777586899290527,
+        "view_cv": 0.4013177543654506,
+        "ad_share": 0.275,
+        "posts_per_day": 2.3489986989709886,
+        "age_days": 1789,
+        "growth_30d": 0.04062964338781575,
+        "score": 0.6972,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 64% on 2026-10-20 with no mentions by other channels",
+          "low reach for the size: 6.1% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 12.25,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 3.3,
+        "cpf": 3.75,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 24.0,
+        "quality": 17.43,
+        "risk": 6.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 69% (lexical match). Reach 6% of 22,411 subscribers (~1,361 views/post). Fraud risk high: subscribers jumped 64% on 2026-10-20 with no mentions by other channels; low reach for the size: 6.1% of subscribers see a post. Price $12/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_256",
+      "title": "Wealth Weekly",
+      "subscribers": 23584,
+      "score": 56.63,
+      "rank": 0,
+      "fit": {
+        "score": 0.6727,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 2359.0,
+        "er": 0.10002544097693351,
+        "err": 0.10061906377204885,
+        "view_cv": 0.3028903674525188,
+        "ad_share": 0.175,
+        "posts_per_day": 1.0703403675480456,
+        "age_days": 1661,
+        "growth_30d": 0.16360765739096111,
+        "score": 0.76,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 11% on 2026-11-04 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 16.63,
+        "price_source": "catalog",
+        "cpm": 7.05,
+        "expected_followers": 5.7,
+        "cpf": 2.937,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 23.54,
+        "quality": 19.0,
+        "risk": 10.0,
+        "price": 4.09
+      },
+      "explanation": "Fit 67% (lexical match). Reach 10% of 23,584 subscribers (~2,359 views/post). Fraud risk high: subscribers jumped 11% on 2026-11-04 with no mentions by other channels. Price $17/post (catalog), CPM $7.05, CPF $2.94 (estimated) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_388",
+      "title": "Paisa Talks",
+      "subscribers": 17294,
+      "score": 53.7,
+      "rank": 0,
+      "fit": {
+        "score": 0.6483,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1408.0,
+        "er": 0.08141551983346826,
+        "err": 0.08774430438302301,
+        "view_cv": 0.41650617800540873,
+        "ad_share": 0.225,
+        "posts_per_day": 0.6353976995004289,
+        "age_days": 845,
+        "growth_30d": 0.9986131977348897,
+        "score": 0.7303,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 95% on 2026-11-20 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 14.71,
+        "price_source": "catalog",
+        "cpm": 10.45,
+        "expected_followers": 3.4,
+        "cpf": 4.353,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 22.69,
+        "quality": 18.26,
+        "risk": 10.0,
+        "price": 2.76
+      },
+      "explanation": "Fit 65% (lexical match). Reach 8% of 17,294 subscribers (~1,408 views/post). Fraud risk high: subscribers jumped 95% on 2026-11-20 with no mentions by other channels. Price $15/post (catalog), CPM $10.45, CPF $4.35 (estimated) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_4",
+      "title": "Smart Savings Daily",
+      "subscribers": 53287,
+      "score": 39.43,
+      "rank": 0,
+      "fit": {
+        "score": 0.5297,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1888.5,
+        "er": 0.03544016364216413,
+        "err": 0.03761799313153302,
+        "view_cv": 0.38362959611606495,
+        "ad_share": 0.15,
+        "posts_per_day": 1.103633759041791,
+        "age_days": 1639,
+        "growth_30d": 1.528206101437586,
+        "score": 0.6567,
+        "notes": [
+          "low reach: 3.5% of subscribers see a post"
+        ]
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.95,
+        "reasons": [
+          "subscribers jumped 142% on 2026-11-06 with no mentions by other channels",
+          "only 3.5% of 53,287 subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 15.66,
+        "price_source": "catalog",
+        "cpm": 8.29,
+        "expected_followers": 4.5,
+        "cpf": 3.455,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 18.54,
+        "quality": 16.42,
+        "risk": 1.0,
+        "price": 3.47
+      },
+      "explanation": "Fit 53% (lexical match). Reach 4% of 53,287 subscribers (~1,888 views/post). Quality notes: low reach: 3.5% of subscribers see a post. Fraud risk high: subscribers jumped 142% on 2026-11-06 with no mentions by other channels; only 3.5% of 53,287 subscribers see a post. Price $16/post (catalog), CPM $8.29, CPF $3.46 (estimated) vs target $0.60."
+    },
+    {
+      "username": "frugal_life_232",
+      "title": "Frugal Life",
+      "subscribers": 69849,
+      "score": 44.61,
+      "rank": 0,
+      "fit": {
+        "score": 0.5122,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4341.0,
+        "er": 0.06214834858050938,
+        "err": 0.06710189122249424,
+        "view_cv": 0.33388167422930715,
+        "ad_share": 0.225,
+        "posts_per_day": 3.2545550163281876,
+        "age_days": 2277,
+        "growth_30d": 1.258146902883745,
+        "score": 0.6994,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 125% on 2026-11-09 with no mentions by other channels",
+          "low reach for the size: 6.2% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 39.07,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 10.4,
+        "cpf": 3.75,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 17.93,
+        "quality": 17.48,
+        "risk": 6.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 51% (lexical match). Reach 6% of 69,849 subscribers (~4,341 views/post). Fraud risk high: subscribers jumped 125% on 2026-11-09 with no mentions by other channels; low reach for the size: 6.2% of subscribers see a post. Price $39/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "coin_notes_364",
+      "title": "Coin Notes",
+      "subscribers": 11708,
+      "score": 58.36,
+      "rank": 0,
+      "fit": {
+        "score": 0.5025,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 957.0,
+        "er": 0.08173898189272293,
+        "err": 0.08558250768705158,
+        "view_cv": 0.3399183991527712,
+        "ad_share": 0.125,
+        "posts_per_day": 3.3605560351864816,
+        "age_days": 789,
+        "growth_30d": 0.02459088124617135,
+        "score": 0.7308,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 102% on 2026-10-16 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 7.38,
+        "price_source": "catalog",
+        "cpm": 7.71,
+        "expected_followers": 2.3,
+        "cpf": 0.96,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 17.59,
+        "quality": 18.27,
+        "risk": 10.0,
+        "price": 12.5
+      },
+      "explanation": "Fit 50% (lexical match). Reach 8% of 11,708 subscribers (~957 views/post). Fraud risk high: subscribers jumped 102% on 2026-10-16 with no mentions by other channels. Price $7/post (catalog), CPM $7.71, CPF $0.96 (historical) vs target $0.60."
+    },
+    {
+      "username": "paisa_talks_36",
+      "title": "Paisa Talks 36",
+      "subscribers": 25284,
+      "score": 51.88,
+      "rank": 0,
+      "fit": {
+        "score": 0.4935,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 4246.5,
+        "er": 0.16795206454674894,
+        "err": 0.1708877155513368,
+        "view_cv": 0.2542507338934211,
+        "ad_share": 0.325,
+        "posts_per_day": 1.5737098652426083,
+        "age_days": 1135,
+        "growth_30d": 0.04401684697332563,
+        "score": 0.8562,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 30% on 2026-10-30 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 38.22,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 10.2,
+        "cpf": 3.75,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 17.27,
+        "quality": 21.4,
+        "risk": 10.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 49% (lexical match). Reach 17% of 25,284 subscribers (~4,246 views/post). Fraud risk high: subscribers jumped 30% on 2026-10-30 with no mentions by other channels. Price $38/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_168",
+      "title": "Wealth Weekly 168",
+      "subscribers": 20603,
+      "score": 43.29,
+      "rank": 0,
+      "fit": {
+        "score": 0.4824,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1137.0,
+        "er": 0.05518613794107654,
+        "err": 0.06045842838421589,
+        "view_cv": 0.3437267143393905,
+        "ad_share": 0.1,
+        "posts_per_day": 1.187174856485479,
+        "age_days": 2260,
+        "growth_30d": 0.006300674025593435,
+        "score": 0.6883,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 98% on 2026-10-30 with no mentions by other channels",
+          "low reach for the size: 5.5% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 10.23,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 2.7,
+        "cpf": 3.749,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 16.88,
+        "quality": 17.21,
+        "risk": 6.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 48% (lexical match). Reach 6% of 20,603 subscribers (~1,137 views/post). Fraud risk high: subscribers jumped 98% on 2026-10-30 with no mentions by other channels; low reach for the size: 5.5% of subscribers see a post. Price $10/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "smart_savings_daily_56",
+      "title": "Smart Savings Daily",
+      "subscribers": 7541,
+      "score": 53.69,
+      "rank": 0,
+      "fit": {
+        "score": 0.4773,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 1037.5,
+        "er": 0.13758122264951597,
+        "err": 0.1443442514255404,
+        "view_cv": 0.40754601432718995,
+        "ad_share": 0.225,
+        "posts_per_day": 1.46551203095819,
+        "age_days": 421,
+        "growth_30d": 0.11801334321719792,
+        "score": 0.8201,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 11% on 2026-11-03 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 9.79,
+        "price_source": "catalog",
+        "cpm": 9.44,
+        "expected_followers": 2.5,
+        "cpf": 1.85,
+        "cpf_source": "historical"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 16.71,
+        "quality": 20.5,
+        "risk": 10.0,
+        "price": 6.49
+      },
+      "explanation": "Fit 48% (lexical match). Reach 14% of 7,541 subscribers (~1,038 views/post). Fraud risk high: subscribers jumped 11% on 2026-11-03 with no mentions by other channels. Price $10/post (catalog), CPM $9.44, CPF $1.85 (historical) vs target $0.60."
+    },
+    {
+      "username": "budget_bites_308",
+      "title": "Budget Bites",
+      "subscribers": 30575,
+      "score": 48.88,
+      "rank": 0,
+      "fit": {
+        "score": 0.4686,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 3274.0,
+        "er": 0.10708094848732624,
+        "err": 0.11313818479149632,
+        "view_cv": 0.30792431583253616,
+        "ad_share": 0.225,
+        "posts_per_day": 0.9193666195092565,
+        "age_days": 1151,
+        "growth_30d": 0.17438064144420973,
+        "score": 0.7713,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 13% on 2026-11-14 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 29.47,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 7.9,
+        "cpf": 3.751,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 16.4,
+        "quality": 19.28,
+        "risk": 10.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 47% (lexical match). Reach 11% of 30,575 subscribers (~3,274 views/post). Fraud risk high: subscribers jumped 13% on 2026-11-14 with no mentions by other channels. Price $29/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "wealth_weekly_20",
+      "title": "Wealth Weekly",
+      "subscribers": 14299,
+      "score": 40.87,
+      "rank": 0,
+      "fit": {
+        "score": 0.4384,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 637.0,
+        "er": 0.044548569830058046,
+        "err": 0.053536960626617246,
+        "view_cv": 0.42094965559514946,
+        "ad_share": 0.25,
+        "posts_per_day": 1.7715181159438933,
+        "age_days": 623,
+        "growth_30d": 1.111800324915079,
+        "score": 0.6713,
+        "notes": [
+          "low reach: 4.5% of subscribers see a post"
+        ]
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 105% on 2026-11-17 with no mentions by other channels",
+          "low reach for the size: 4.5% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 6.68,
+        "price_source": "catalog",
+        "cpm": 10.49,
+        "expected_followers": 1.5,
+        "cpf": 4.369,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.34,
+        "quality": 16.78,
+        "risk": 6.0,
+        "price": 2.75
+      },
+      "explanation": "Fit 44% (lexical match). Reach 4% of 14,299 subscribers (~637 views/post). Quality notes: low reach: 4.5% of subscribers see a post. Fraud risk high: subscribers jumped 105% on 2026-11-17 with no mentions by other channels; low reach for the size: 4.5% of subscribers see a post. Price $7/post (catalog), CPM $10.49, CPF $4.37 (estimated) vs target $0.60."
+    },
+    {
+      "username": "coin_notes_12",
+      "title": "Coin Notes 12",
+      "subscribers": 11274,
+      "score": 41.42,
+      "rank": 0,
+      "fit": {
+        "score": 0.4286,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 625.5,
+        "er": 0.055481639169771155,
+        "err": 0.06016276388149725,
+        "view_cv": 0.37658741110376376,
+        "ad_share": 0.125,
+        "posts_per_day": 3.989317450865619,
+        "age_days": 534,
+        "growth_30d": 1.34630593132154,
+        "score": 0.6888,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.7,
+        "reasons": [
+          "subscribers jumped 129% on 2026-11-03 with no mentions by other channels",
+          "low reach for the size: 5.5% of subscribers see a post"
+        ]
+      },
+      "price": {
+        "price_per_post": 5.63,
+        "price_source": "estimated",
+        "cpm": 9.0,
+        "expected_followers": 1.5,
+        "cpf": 3.75,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 15.0,
+        "quality": 17.22,
+        "risk": 6.0,
+        "price": 3.2
+      },
+      "explanation": "Fit 43% (lexical match). Reach 6% of 11,274 subscribers (~626 views/post). Fraud risk high: subscribers jumped 129% on 2026-11-03 with no mentions by other channels; low reach for the size: 5.5% of subscribers see a post. Price $6/post (estimated), CPM $9.00, CPF $3.75 (estimated) vs target $0.60."
+    },
+    {
+      "username": "trip_notes_322",
+      "title": "Trip Notes",
+      "subscribers": 28710,
+      "score": 42.06,
+      "rank": 0,
+      "fit": {
+        "score": 0.0386,
+        "topic": null,
+        "method": "lexical",
+        "reason": null
+      },
+      "quality": {
+        "avg_views": 6103.5,
+        "er": 0.2125914315569488,
+        "err": 0.21261842563566702,
+        "view_cv": 0.27181638513794565,
+        "ad_share": 0.025,
+        "posts_per_day": 3.4678413848921483,
+        "age_days": 470,
+        "growth_30d": 0.026970954356846474,
+        "score": 0.9401,
+        "notes": []
+      },
+      "fraud": {
+        "risk": "high",
+        "score": 0.5,
+        "reasons": [
+          "subscribers jumped 29% on 2026-10-03 with no mentions by other channels"
+        ]
+      },
+      "price": {
+        "price_per_post": 24.41,
+        "price_source": "estimated",
+        "cpm": 4.0,
+        "expected_followers": 14.6,
+        "cpf": 1.666,
+        "cpf_source": "estimated"
+      },
+      "within_limits": true,
+      "in_budget_plan": false,
+      "components": {
+        "fit": 1.35,
+        "quality": 23.5,
+        "risk": 10.0,
+        "price": 7.2
+      },
+      "explanation": "Fit 4% (lexical match). Reach 21% of 28,710 subscribers (~6,104 views/post). Fraud risk high: subscribers jumped 29% on 2026-10-03 with no mentions by other channels. Price $24/post (estimated), CPM $4.00, CPF $1.67 (estimated) vs target $0.60."
+    }
+  ],
+  "budget_plan_total": 1491.86,
+  "elapsed_seconds": 0.11,
+  "llm_cost_usd": 0.0
+}
